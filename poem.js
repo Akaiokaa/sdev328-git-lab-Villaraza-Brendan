@@ -43,6 +43,11 @@ const poem = `
     Who brave the night and make it work.
     We'll meet again at dawn's first ray,
     With coffee brewed and bugs to slay.
+
+    I want to rest, I want to sleep,
+    Let silence pull me far below,
+    Where tired thoughts no longer keep,
+    And dreams move softly, slow and low.
 `;
 
 console.log(poem);
